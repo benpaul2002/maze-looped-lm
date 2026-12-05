@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.zip
+runs/
+hand_n8.png
+CLAUDE.md
+NOTES.md
